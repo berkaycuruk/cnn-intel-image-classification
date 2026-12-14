@@ -12,8 +12,10 @@ Veri setini indirip `seg_train` ve `seg_test` klasörlerini `train.py` ile aynı
 ## Kurulum ve çalıştırma
 
 pip install torch torchvision gradio pillow scikit-learn matplotlib
-python train.py    # eğitim, model.pth üretir
-python app.py      # canlı tahmin arayüzü
+
+python train.py    = eğitim, model.pth üretir
+
+python app.py      = canlı tahmin arayüzü
 
 ## Sonuçlar
 
